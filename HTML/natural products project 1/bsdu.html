@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            width: 200px;           height: 200px;
+            background-color: red;
+        }
+        </style>
+</head>
+<body>
+    <div id="box"></div>
+    <button id="btn">Change Color</button>
+    <script>
+        const bx = document.getElementById('box');
+        const button = document.getElementById('btn');
+
+        button.addEventListener('click', () => {
+            bx.style.backgroundColor = 'blue';
+        });
+         bx.addEventListener('mouseover', () => {
+            bx.style.backgroundColor = 'green';
+        });
+         bx.addEventListener('mouseout', () => {
+            bx.style.backgroundColor = 'blue';
+        });
+         button.addEventListener('mousedown', () => {
+            bx.style.backgroundColor = 'yellow';
+        });
+    </script>
+    
+</body>
+</html>
